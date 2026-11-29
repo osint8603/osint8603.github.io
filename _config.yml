@@ -1,0 +1,21 @@
+title: the footnote guy
+description: >-
+  panic less. read the post-mortem. old enough to remember it the first time.
+  curious enough to check the files.
+author: Tim S.
+url: "https://osint8603.github.io"
+baseurl: ""
+theme: minima
+minima:
+  social_links:
+    x: osint8_
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+twitter:
+  username: osint8_
+  card: summary_large_image
+logo: /assets/img/avatar.jpg
+defaults:
+  - scope: { path: "", type: "posts" }
+    values: { layout: "post", image: /assets/img/banner.jpg }
