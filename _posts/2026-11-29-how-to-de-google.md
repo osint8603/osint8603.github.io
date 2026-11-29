@@ -4,7 +4,7 @@ date: 2026-11-29 18:25:00 -0500
 description: "Export your data, move your email, files and phone number, and untangle Sign in with Google, using the steps from Google's, Proton's and Fastmail's own help pages."
 ---
 
-Google can disable your whole account, and with it your email, phone, photos, payments and every site you log into with "Sign in with Google." Google's own help page says so. If that's too much eggs in one basket for you, here's how to move out.
+Google can disable your whole account, and with it your email, phone, photos, payments and every site you log into with "Sign in with Google." Google's own help page says so. If that's too many eggs in one basket for you, here's how to move out.
 
 Why I'm doing it: [One Text, Seventeen Years Gone: Google's Account Blast Radius](/2026/11/29/google-account-blast-radius.html).
 
