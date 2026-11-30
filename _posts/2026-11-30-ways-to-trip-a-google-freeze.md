@@ -18,6 +18,8 @@ Ed Andersen paid for fried chicken at a Family Mart with his Android phone. Goog
 
 Noah's long-inactive Gmail was disabled after he redeemed a gifted trial. Google's screen said the account looked "created or used with multiple other accounts" and "might have been created by a computer program or bot." He was reinstated about a day later. (Nov 28–29, 2026)
 
+**Update, Nov 30, 2026:** Ars Technica identifies him as Noah Dunnagan, an engineer at Railway. After his X post spread, Google restored his account over the holiday weekend and said the suspension had nothing to do with Antigravity. Google says it is "significantly expanding" SMS verification to clear account locks starting December 1. Ars notes the specifics are murky, it "won't be available 100 percent of the time," and "most people whose accounts are flagged like this won't be able to count on Google to mobilize a crisis response team on a holiday weekend." ([Ars Technica](https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/))
+
 ## 4. An AI agent acting through your account
 
 One text, sent by an AI agent through Google Voice, froze my account, including 17 years of calls and texts. The whole story: [One Text, Seventeen Years Gone](/2026/11/29/google-account-blast-radius.html).
