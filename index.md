@@ -2,7 +2,7 @@
 layout: home
 ---
 
-<img src="/assets/img/banner.jpg" alt="The word DE-GOOGLE with its colors peeling off, and a moving box of email, keys and files" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
+<img src="/assets/img/banner.jpg" alt="Canoe on a misty lake in autumn" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
 
 <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;">
   <img src="/assets/img/avatar.jpg" alt="Tim S." style="width:84px;height:84px;border-radius:50%;">

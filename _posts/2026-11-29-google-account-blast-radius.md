@@ -2,7 +2,10 @@
 title: "One Text, Seventeen Years Gone: Google's Account Blast Radius"
 date: 2026-11-29 17:35:00 -0500
 description: "A weekend of Google account freezes, from fried chicken to Gemini, and why one company holding your phone, mail and money with no help desk is the real problem."
+image: /assets/img/de-google.jpg
 ---
+
+<img src="/assets/img/de-google.jpg" alt="The word DE-GOOGLE with its colors peeling off, and a moving box of email, keys and files" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
 
 This weekend a lot of people found out what I already knew: when Google turns off your account, it turns off your life.
 

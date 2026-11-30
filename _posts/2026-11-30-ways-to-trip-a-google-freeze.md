@@ -2,7 +2,10 @@
 title: "Five Ways to Trip a Google Account Freeze"
 date: 2026-11-30 13:50:00 -0500
 description: "Medical photos, a fried-chicken payment, an old account with a free trial, an AI agent's text, and third-party coding tools: five documented ways people have tripped Google's automated account enforcement."
+image: /assets/img/de-google.jpg
 ---
+
+<img src="/assets/img/de-google.jpg" alt="The word DE-GOOGLE with its colors peeling off, and a moving box of email, keys and files" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
 
 Google doesn't send a person to look at your account. It sends a system. When that system decides something looks wrong, the penalty can land on the whole account, and the way back is a form. Here are five documented ways people have tripped it.
 
