@@ -27,9 +27,13 @@ Noah's long-inactive Gmail was disabled after he redeemed a gifted trial. Google
 
 One text, sent by an AI agent through Google Voice, froze my account, including 17 years of calls and texts. The whole story: [One Text, Seventeen Years Gone](/2026/11/29/google-account-blast-radius.html).
 
+**Update, Nov 30, 2026:** My account works again. It came back with no message from Google and no explanation.
+
 ## 5. Third-party tools on Google's AI coding products
 
 Google's appeal form for Antigravity, Gemini CLI and Gemini Code Assist cites using outside tools with their logins and reselling the services. Google staff say that suspends the tool, not the whole account. (Nov 2026)
+
+**Update, Nov 30, 2026:** "Not the whole account" can still be a lot. A Japanese security researcher, @nntomoya, posted the notice he got after an Antigravity violation: on Nov 4, 2026, Google restricted his access to Gemini, AI Studio, Search and Antigravity. He says Google Maps also stopped working without notice (Maps isn't on the notice), that several warnings arrived at once on a day he wasn't using the tool, and that his appeal was rejected. ([his X post](https://x.com/nntomoya/status/2127063709835317469), in Japanese)
 
 ## The common thread
 
