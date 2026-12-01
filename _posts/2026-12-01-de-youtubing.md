@@ -1,6 +1,6 @@
 ---
 title: "De-YouTubing: If YouTube Holds Your Only Copy, You're Renting It"
-date: 2026-12-01 09:30:00 -0500
+date: 2026-12-01 09:20:00 -0500
 description: "YouTube had a rough November for creators. Back up your channel, then pick a new home: PeerTube, Vimeo's new free tier, Nebula, the Internet Archive, or your own site."
 image: /assets/img/de-youtube.jpg
 ---
