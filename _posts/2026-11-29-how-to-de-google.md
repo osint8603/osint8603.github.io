@@ -5,11 +5,11 @@ description: "Export your data, move your email, files and phone number, and unt
 image: /assets/img/de-google.jpg
 ---
 
-<img src="/assets/img/de-google.jpg" alt="The word DE-GOOGLE with its colors peeling off, and a moving box of email, keys and files" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
+<img src="https://osint8603.github.io/assets/img/de-google.jpg" alt="The word DE-GOOGLE with its colors peeling off, and a moving box of email, keys and files" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
 
 Google can disable your whole account, and with it your email, phone, photos, payments and every site you log into with "Sign in with Google." Google's own help page says so. If that's too many eggs in one basket for you, here's how to move out.
 
-Why I'm doing it: [One Text, Seventeen Years Gone: Google's Account Blast Radius](/2026/11/29/google-account-blast-radius.html).
+Why I'm doing it: [One Text, Seventeen Years Gone: Google's Account Blast Radius](https://osint8603.github.io/2026/11/29/google-account-blast-radius.html).
 
 You don't have to do it in a weekend. Move the things that would hurt most first, and keep the old account alive until everything has landed.
 

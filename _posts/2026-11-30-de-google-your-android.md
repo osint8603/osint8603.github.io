@@ -5,11 +5,11 @@ description: "De-Googling doesn't mean buying an iPhone. Keep your Android phone
 image: /assets/img/de-google-android.jpg
 ---
 
-<img src="/assets/img/de-google-android.jpg" alt="An Android phone with its Google-colored cord unplugged, next to the words DE-GOOGLE YOUR ANDROID, one step at a time" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
+<img src="https://osint8603.github.io/assets/img/de-google-android.jpg" alt="An Android phone with its Google-colored cord unplugged, next to the words DE-GOOGLE YOUR ANDROID, one step at a time" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
 
 De-Googling doesn't mean buying an iPhone. You can keep your Android phone and unplug it from Google one step at a time. Here's how I'm doing it. The apps and settings here are free; Proton's free plans have storage limits, so a big photo library may need a paid plan.
 
-This is the phone half of [How to De-Google, Step by Step](/2026/11/29/how-to-de-google.html). Why I'm doing it: [One Text, Seventeen Years Gone](/2026/11/29/google-account-blast-radius.html).
+This is the phone half of [How to De-Google, Step by Step](https://osint8603.github.io/2026/11/29/how-to-de-google.html). Why I'm doing it: [One Text, Seventeen Years Gone](https://osint8603.github.io/2026/11/29/google-account-blast-radius.html).
 
 **1. Swap the apps first.**
 - Install Proton Mail, Pass, Drive and Calendar, or your privacy apps of choice.

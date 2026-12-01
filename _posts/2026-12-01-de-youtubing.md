@@ -5,7 +5,7 @@ description: "YouTube had a rough November for creators. Back up your channel, t
 image: /assets/img/de-youtube.jpg
 ---
 
-<img src="/assets/img/de-youtube.jpg" alt="A monitor with a red play button, an arrow down to an external drive, next to the words DE-YOUTUBE YOUR VIDEOS, keep your own copy" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
+<img src="https://osint8603.github.io/assets/img/de-youtube.jpg" alt="A monitor with a red play button, an arrow down to an external drive, next to the words DE-YOUTUBE YOUR VIDEOS, keep your own copy" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
 
 YouTube had a rough November.
 
@@ -18,7 +18,7 @@ YouTube's line is that it uses "a combo of automated systems & human reviews." T
 
 YouTube is now testing a 30-day "locked" period for some spam flags instead of instant termination. It's an experiment, open only to channels YouTube deems eligible. ([Tubefilter, November 3, 2026](https://www.tubefilter.com/2026/11/03/youtube-spam-policy-content-violation-grace-period-appeals/))
 
-Same lesson as [de-Googling](/2026/11/29/how-to-de-google.html): a platform is a billboard, not a vault.
+Same lesson as [de-Googling](https://osint8603.github.io/2026/11/29/how-to-de-google.html): a platform is a billboard, not a vault.
 
 **Step 1: Get your stuff out.**
 - Download your channel with Google Takeout while you still can.

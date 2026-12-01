@@ -5,7 +5,7 @@ description: "A weekend of Google account freezes, from fried chicken to Gemini,
 image: /assets/img/de-google.jpg
 ---
 
-<img src="/assets/img/de-google.jpg" alt="The word DE-GOOGLE with its colors peeling off, and a moving box of email, keys and files" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
+<img src="https://osint8603.github.io/assets/img/de-google.jpg" alt="The word DE-GOOGLE with its colors peeling off, and a moving box of email, keys and files" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
 
 This weekend a lot of people found out what I already knew: when Google turns off your account, it turns off your life.
 

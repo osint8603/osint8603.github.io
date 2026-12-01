@@ -5,7 +5,7 @@ description: "Medical photos, a fried-chicken payment, an old account with a fre
 image: /assets/img/de-google.jpg
 ---
 
-<img src="/assets/img/de-google.jpg" alt="The word DE-GOOGLE with its colors peeling off, and a moving box of email, keys and files" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
+<img src="https://osint8603.github.io/assets/img/de-google.jpg" alt="The word DE-GOOGLE with its colors peeling off, and a moving box of email, keys and files" style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
 
 Google doesn't send a person to look at your account. It sends a system. When that system decides something looks wrong, the penalty can land on the whole account, and the way back is a form. Here are five documented ways people have tripped it.
 
@@ -25,7 +25,7 @@ Noah's long-inactive Gmail was disabled after he redeemed a gifted trial. Google
 
 ## 4. An AI agent acting through your account
 
-One text, sent by an AI agent through Google Voice, froze my account, including 17 years of calls and texts. The whole story: [One Text, Seventeen Years Gone](/2026/11/29/google-account-blast-radius.html).
+One text, sent by an AI agent through Google Voice, froze my account, including 17 years of calls and texts. The whole story: [One Text, Seventeen Years Gone](https://osint8603.github.io/2026/11/29/google-account-blast-radius.html).
 
 **Update, Nov 30, 2026:** My account works again. It came back with no message from Google and no explanation.
 
@@ -39,4 +39,4 @@ Google's appeal form for Antigravity, Gemini CLI and Gemini Code Assist cites us
 
 Automated systems decide. The penalty can hit everything tied to the account. The appeal is a form.
 
-If that makes you want fewer eggs in one basket, here's my step-by-step guide: [How to De-Google, Step by Step](/2026/11/29/how-to-de-google.html).
+If that makes you want fewer eggs in one basket, here's my step-by-step guide: [How to De-Google, Step by Step](https://osint8603.github.io/2026/11/29/how-to-de-google.html).
