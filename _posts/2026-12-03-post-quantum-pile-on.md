@@ -59,6 +59,17 @@ Same list as last time, because the advice didn't change. Only the volume did.
 4. **If you run servers,** inventory where RSA and elliptic-curve keys live, prefer TLS 1.3 with hybrid post-quantum key exchange, and watch your vendors' timelines.
 5. **Ignore anyone selling urgency.** A "quantum-safe wallet" pitched in your replies today is the scam, not the solution.
 
+## If you run a small business
+
+Short version: you mostly don't fix this yourself. Your vendors do. Your job is making sure they are.
+
+1. **Make a simple list.** The NSA's December 1 advisory, "Immediate Actions to Push Toward Post-Quantum," starts with an inventory: "a simple list of products (make/model/patch level), owners." For a small shop, that's your website host, email, point-of-sale, payment processor, VPN (virtual private network), Wi-Fi router, and the cloud software you log into.
+2. **Ask your vendors.** In November, CISA, the NSA, and Australia's cyber agency published "Post-Quantum Questions to Ask Your Vendors," tagged for small and medium businesses. CISA's summary: "effective PQC transition depends on vendor readiness." Ask each vendor for its post-quantum plan and dates. Ask before signing anything long: the guidance flags "long-term contracts or cloud service agreements, where cryptographic choices may be difficult to change."
+3. **Install the updates.** From the NSA: "Many immediate implementations depend on features already available in vendor or product updates." That includes router, firewall, and point-of-sale firmware.
+4. **If you run your own website or server,** the NSA's quick win is TLS 1.3 (TLS is the protocol behind the padlock in your browser), with post-quantum settings turned on "where available." If your host or Cloudflare handles that, check that it's on.
+5. **List what can't be updated.** Old gear that won't take updates gets replaced or walled off. The NSA suggests "segmenting the system or restricting the traffic path."
+6. **Mind long-lived data.** Harvest-now-decrypt-later matters most for records that must stay private for years, like client files and financial or medical records. The 2023 CISA, NSA, and NIST (National Institute of Standards and Technology) readiness factsheet says to note how long each dataset needs protecting.
+
 ## The post-mortem
 
 The signal: the government and eight competitors just said the same thing in public. The noise: threads reading that as proof something is already broken, which none of the statements say.
@@ -78,3 +89,6 @@ Swap the locks. Skip the panic. And read the statement, not the thread about the
 - Reuters, crypto market below $2 trillion (Dec 3, 2026): <https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609>
 - CoinDesk, Satoshi-era wallets (Dec 3, 2026): <https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years>
 - Cointelegraph, dormant wallets (Dec 3, 2026): <https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns>
+- NSA, "Immediate Actions to Push Toward Post-Quantum" (Dec 1, 2026): <https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF>
+- CISA, "Post-Quantum Questions to Ask Your Vendors" (Nov 5, 2026): <https://www.cisa.gov/resources-tools/resources/post-quantum-questions-ask-your-vendors>
+- CISA, NSA, and NIST, "Quantum-Readiness: Migration to Post-Quantum Cryptography" (Aug 21, 2023): <https://www.cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography>
