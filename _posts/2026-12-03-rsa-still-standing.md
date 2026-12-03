@@ -1,6 +1,6 @@
 ---
 title: "Is RSA Broken? Not Publicly. Read the NSA's Checklist, Not the Thread"
-date: 2026-12-03 13:15:00 -0500
+date: 2026-12-03 12:55:00 -0500
 description: "My feed says RSA is dead again. Five days after my first RSA post, here's what's been confirmed, what hasn't, and what the NSA's own to-do list actually names."
 image: /assets/img/rsa-still-standing.jpg
 ---
