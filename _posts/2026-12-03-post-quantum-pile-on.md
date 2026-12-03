@@ -1,6 +1,6 @@
 ---
 title: "The Post-Quantum Pile-On: Swap the Locks, Skip the Panic"
-date: 2026-12-03 08:25:00 -0500
+date: 2026-12-03 08:15:00 -0500
 description: "The NSA, eight tech giants, and Cloudflare's CEO all said the same thing overnight: move to post-quantum encryption. Bitcoin dropped hard. Here's what was actually said, and what it means for the rest of us."
 image: /assets/img/post-quantum-pile-on.jpg
 ---
