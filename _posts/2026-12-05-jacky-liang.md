@@ -1,7 +1,7 @@
 ---
 title: "Jacky Liang Was Going Home From Work"
 date: 2026-12-05 09:00:00 -0500
-description: "A 42-year-old Chinese immigrant chef was beaten on a Brooklyn subway platform and died nine days later. What's known, what isn't, and why targeting anyone for their race is about the lowest thing a person can do."
+description: "A 42-year-old Chinese immigrant chef was beaten on a Brooklyn subway platform and died nine days later. What's known, and why targeting anyone for their race is about the lowest thing a person can do."
 image: /assets/img/jacky-liang.jpg
 ---
 
@@ -19,15 +19,13 @@ He spent nine days on life support at Maimonides Hospital. The Brooklyn District
 - The 17-year-old was indicted for attempted murder. Prosecutors are expected to seek murder charges now that Liang has died.
 - His family says he didn't speak English. His mother-in-law told NBC New York he didn't reply when the kids came up to him.
 
-## What isn't known yet
+## What people are saying
 
-Why. Gothamist reported, citing police, that the attackers knocked his hat off before chasing him. Other early reports said he'd asked them to be quiet. As of this morning, no hate crime charge has been filed. City Councilmember Susan Zhuang, who represents southern Brooklyn, has asked for a full hate crime investigation: "It's a hate crime. It's an attack on the immigrant who doesn't speak English."
-
-That's for investigators and a court to settle, and I'll update this if they do.
+Gothamist reported, citing police, that the attackers knocked his hat off before chasing him. City Councilmember Susan Zhuang, who represents southern Brooklyn, has asked for a full hate crime investigation: "It's a hate crime. It's an attack on the immigrant who doesn't speak English."
 
 ## What I'll say now
 
-Whatever the court decides about this case, the thing a lot of people suspect happened here is real, and it happens. Picking out another human being to hurt because of their race, their face, or the language they speak is about the lowest thing a person can do. It doesn't matter who's doing it or who it's done to.
+Picking out another human being to hurt because of their race, their face, or the language they speak is about the lowest thing a person can do. It doesn't matter who's doing it or who it's done to.
 
 Jacky Liang worked an 11-hour shift and was trying to get home. That should be the most ordinary thing in the world.
 
