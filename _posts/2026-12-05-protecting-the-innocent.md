@@ -14,3 +14,7 @@ My father told me when I was a kid that there is nothing more important in life 
 If I'm in a parking garage or subway and there are a bunch of violent people harming someone else, my job is not to run away. My job is to help the innocent person or persons however I can.
 
 There is no other reason for me to be here on this earth, nothing that is more important.
+
+<img src="https://osint8603.github.io/assets/img/brooklyn-bridge-march.jpg" alt="A huge crowd marching across the Brooklyn Bridge toward Manhattan for Jacky Liang." style="width:100%;border-radius:8px;margin-top:1.5rem;">
+
+*The march across the Brooklyn Bridge for Jacky Liang, December 5, 2026.*
