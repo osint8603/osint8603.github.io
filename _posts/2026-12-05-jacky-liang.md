@@ -16,13 +16,14 @@ He spent nine days on life support at Maimonides Hospital. The Brooklyn District
 ## What's known
 
 - Police have arrested three minors: a 12-year-old boy, a 17-year-old boy, and a 15-year-old girl (who first told police she was 16).
+- On December 4, police rearrested the girl, said they now consider her a bystander, dropped her attempted murder charge, and charged her with assault, gang assault and false impersonation (ABC News). The 12-year-old turned 13 on December 3; both younger defendants' cases are in Family Court (ABC7 New York).
 - The NYPD released surveillance photos of the two boys the day after the attack (People) and of the girl on December 1 (NBC New York). Police described the girl as "a Black female pictured with orange hair" (Fox News, December 1). No police description or news report I've found states the two boys' race.
 - The 17-year-old was indicted for attempted murder. Prosecutors are expected to seek murder charges now that Liang has died.
 - His family says he didn't speak English. His mother-in-law told NBC New York he didn't reply when the kids came up to him.
 
 ## What people are saying
 
-Gothamist reported, citing police, that the attackers knocked his hat off before chasing him. City Councilmember Susan Zhuang, who represents southern Brooklyn, has asked for a full hate crime investigation: "It's a hate crime. It's an attack on the immigrant who doesn't speak English."
+Gothamist reported, citing police, that the attackers knocked his hat off before chasing him. City Councilmember Susan Zhuang, who represents southern Brooklyn, has asked for a full hate crime investigation: "It's a hate crime. It's an attack on the immigrant who doesn't speak English." The NYPD hasn't classified the attack as a hate crime (CBS New York). Brooklyn District Attorney Eric Gonzalez said there isn't yet enough evidence that bias drove it, but he hasn't ruled it out (ABC7 New York).
 
 ## Today: moment of silence and march
 
@@ -55,4 +56,6 @@ Jacky Liang worked an 11-hour shift and was trying to get home. That should be t
 - [Fox News: Chef in coma after Thanksgiving Eve attack, young suspects, 12 and 17, arrested](https://www.foxnews.com/us/michael-ruiz-chef-coma-thanksgiving-eve-attack-young-suspects-12-17-arrested)
 - [People: Chef suffered brain injury after Thanksgiving Eve attack](https://people.com/chef-suffered-brain-injury-thanksgiving-eve-attack-suspects-as-young-as-12-arrested-12292874)
 - [NBC New York: 2 kids arrested, girl wanted](https://www.nbcnewyork.com/brooklyn/brooklyn-subway-beating-12-year-old-suspect-attempted-murder/6577782/)
+- [ABC7 New York: Chef Jacky Jie Cai Liang dies after Brooklyn subway attack](https://abc7ny.com/story/brooklyn-chef-jacky-jie-cai-liang-dies-vicious-subway-attack-da-says/20118635/)
+- [CBS New York: 16-year-old girl arrested](https://www.cbsnews.com/newyork/news/brooklyn-subway-station-attack-3rd-suspect-arrested)
 - [NBC New York: Teen girl becomes third charged](https://www.nbcnewyork.com/brooklyn/teen-girl-third-charged-attempted-murder-brooklyn-subway-attack/6579100/)
