@@ -16,7 +16,7 @@ He spent nine days on life support at Maimonides Hospital. The Brooklyn District
 ## What's known
 
 - Police have arrested three minors: a 12-year-old boy, a 17-year-old boy, and a 15-year-old girl (who first told police she was 16).
-- While they were still looking for the girl, police described her as "a Black female pictured with orange hair" (Fox News, December 1). No report I've found gives the two boys' race.
+- The NYPD released surveillance photos of the two boys the day after the attack (People) and of the girl on December 1 (NBC New York). Police described the girl as "a Black female pictured with orange hair" (Fox News, December 1). No police description or news report I've found states the two boys' race.
 - The 17-year-old was indicted for attempted murder. Prosecutors are expected to seek murder charges now that Liang has died.
 - His family says he didn't speak English. His mother-in-law told NBC New York he didn't reply when the kids came up to him.
 
@@ -53,4 +53,6 @@ Jacky Liang worked an 11-hour shift and was trying to get home. That should be t
 - [Gothamist: Immigrant chef brutally beaten by teens on subway platform has died](https://gothamist.com/news/immigrant-chef-brutally-beaten-by-teens-on-subway-platform-has-died-officials-said)
 - [CBS New York: 17-year-old, 12-year-old face charges](https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/)
 - [Fox News: Chef in coma after Thanksgiving Eve attack, young suspects, 12 and 17, arrested](https://www.foxnews.com/us/michael-ruiz-chef-coma-thanksgiving-eve-attack-young-suspects-12-17-arrested)
+- [People: Chef suffered brain injury after Thanksgiving Eve attack](https://people.com/chef-suffered-brain-injury-thanksgiving-eve-attack-suspects-as-young-as-12-arrested-12292874)
+- [NBC New York: 2 kids arrested, girl wanted](https://www.nbcnewyork.com/brooklyn/brooklyn-subway-beating-12-year-old-suspect-attempted-murder/6577782/)
 - [NBC New York: Teen girl becomes third charged](https://www.nbcnewyork.com/brooklyn/teen-girl-third-charged-attempted-murder-brooklyn-subway-attack/6579100/)
