@@ -23,6 +23,21 @@ He spent nine days on life support at Maimonides Hospital. The Brooklyn District
 
 Gothamist reported, citing police, that the attackers knocked his hat off before chasing him. City Councilmember Susan Zhuang, who represents southern Brooklyn, has asked for a full hate crime investigation: "It's a hate crime. It's an attack on the immigrant who doesn't speak English."
 
+## Today: moment of silence and march
+
+United Chinese Americans (UCA) has called a national moment of silence for Jacky Liang today, Saturday, December 5, at 1:00 p.m. Eastern (10:00 a.m. Pacific), under the banner "No More Silence" and "Stop hate. Stand together for safety."
+
+In New York, the same flyer lists a rally and march:
+
+- **1:00 p.m.** Rally at Cadman Plaza, Brooklyn
+- **1:30 p.m.** March across the Brooklyn Bridge
+- **2:00 p.m.** End at New York City Hall
+
+If you can't be there, the moment of silence works from anywhere.
+
+<img src="https://osint8603.github.io/assets/img/jacky-liang-uca-flyer.jpg" alt="United Chinese Americans flyer: In Loving Memory, Jacky Jie Cai Liang, Age 42. No More Silence. National moment of silence Saturday, December 5, at 1:00 PM EST / 10:00 AM PST. Stop hate. Stand together for safety. Rally and march Saturday, December 5: 1:00 PM rally at Brooklyn Cadman Plaza, 1:30 PM march across the Brooklyn Bridge, 2:00 PM end at New York City Hall." style="width:100%;max-width:560px;display:block;margin:1rem auto;border-radius:8px;">
+<p style="text-align:center;font-size:0.85em;">Flyer: United Chinese Americans</p>
+
 ## What I'll say now
 
 Picking out another human being to hurt because of their race, their face, or the language they speak is about the lowest thing a person can do. It doesn't matter who's doing it or who it's done to.
@@ -31,6 +46,7 @@ Jacky Liang worked an 11-hour shift and was trying to get home. That should be t
 
 ## Sources
 
+- United Chinese Americans (UCA) flyer for the December 5 moment of silence, rally, and march
 - [AP: A Chinese immigrant chef dies after an NYC subway attack, 12-year-old among charged](https://apnews.com/article/new-york-subway-attack-charges-death-f436c9c9b65d2c1e8428286f1fcf9c81)
 - [ABC News: Chef assaulted on New York City subway platform declared dead](https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549)
 - [Gothamist: Immigrant chef brutally beaten by teens on subway platform has died](https://gothamist.com/news/immigrant-chef-brutally-beaten-by-teens-on-subway-platform-has-died-officials-said)
