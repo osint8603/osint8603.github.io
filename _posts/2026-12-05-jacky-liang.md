@@ -1,7 +1,7 @@
 ---
 title: "Jacky Liang Was Going Home From Work"
 date: 2026-12-05 09:00:00 -0500
-description: "A 42-year-old Chinese immigrant chef was beaten on a Brooklyn subway platform and died nine days later. What's known, and why targeting anyone for their race is about the lowest thing a person can do."
+description: "A 42-year-old immigrant chef was beaten on a Brooklyn subway platform and died nine days later. What's known, and why targeting anyone for their race is about the lowest thing a person can do."
 image: /assets/img/jacky-liang.jpg
 ---
 
@@ -9,7 +9,7 @@ image: /assets/img/jacky-liang.jpg
 
 My whole feed this morning is about one man.
 
-Jie Cai "Jacky" Liang, 42, was a Chinese immigrant chef. On the night of November 25, 2026, the night before Thanksgiving, he was riding a D train home from his restaurant job in Brooklyn. Police say a group of young people approached him around 9:20 p.m. He tried to get off the train at the Fort Hamilton Parkway station. They chased him onto the platform, punched and kicked him, and stomped on his head while he lay unconscious. Then they left.
+Jie Cai "Jacky" Liang, 42, was an immigrant chef. On the night of November 25, 2026, the night before Thanksgiving, he was riding a D train home from his restaurant job in Brooklyn. Police say a group of young people approached him around 9:20 p.m. He tried to get off the train at the Fort Hamilton Parkway station. They chased him onto the platform, punched and kicked him, and stomped on his head while he lay unconscious. Then they left.
 
 He spent nine days on life support at Maimonides Hospital. The Brooklyn District Attorney's office said he died on Friday, December 4. He leaves a wife and an 11-year-old son.
 
