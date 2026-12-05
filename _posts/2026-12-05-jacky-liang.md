@@ -1,6 +1,6 @@
 ---
 title: "Jacky Liang Was Going Home From Work"
-date: 2026-12-05 09:20:00 -0500
+date: 2026-12-05 09:00:00 -0500
 description: "A 42-year-old Chinese immigrant chef was beaten on a Brooklyn subway platform and died nine days later. What's known, what isn't, and why targeting anyone for their race is about the lowest thing a person can do."
 image: /assets/img/jacky-liang.jpg
 ---
