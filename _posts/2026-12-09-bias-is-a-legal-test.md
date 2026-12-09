@@ -2,10 +2,10 @@
 title: "Bias Is a Legal Test. Here Is What Predicts Violence."
 date: 2026-12-09 08:30:00 -0500
 description: "What New York requires to call an attack a hate crime, what it changes at sentencing, and what the research says predicts violent offending."
-image: /assets/img/bias-motivated.jpg
+image: /assets/img/why-violent.jpg
 ---
 
-<img src="https://osint8603.github.io/assets/img/bias-motivated.jpg" alt="Black, white and yellow silhouette poster reading BIAS-MOTIVATED: a man stands between an attacker and a woman outside her shop." style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
+<img src="https://osint8603.github.io/assets/img/why-violent.jpg" alt="Yellow and black poster: WHY ARE PEOPLE VIOLENT? Self-control, low IQ, absent father." style="width:100%;border-radius:8px;margin-bottom:1.5rem;">
 
 ## What "bias-motivated" means in New York
 
